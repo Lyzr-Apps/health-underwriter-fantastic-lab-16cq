@@ -1,0 +1,33 @@
+{
+  "agent_name": "Telemedical Voice Agent",
+  "agent_id": "699494a5c2206719ff3ab4f9",
+  "agent_type": "voice",
+  "accessor": "voice",
+  "has_module_outputs": false,
+  "response_schema": {
+    "transcript_summary": {
+      "type": "string",
+      "description": "Summary of the voice assessment"
+    },
+    "lifestyle_assessment": {
+      "type": "string",
+      "description": "Lifestyle factors collected"
+    },
+    "symptom_history": {
+      "type": "string",
+      "description": "Symptoms and medical history"
+    },
+    "family_history": {
+      "type": "string",
+      "description": "Family medical history"
+    },
+    "medications": {
+      "type": "string",
+      "description": "Current medications"
+    },
+    "risk_observations": {
+      "type": "string",
+      "description": "Risk factors observed during assessment"
+    }
+  }
+}

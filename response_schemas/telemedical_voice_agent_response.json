@@ -1,0 +1,8 @@
+{
+  "agent_name": "Telemedical Voice Agent",
+  "agent_id": "699494a5c2206719ff3ab4f9",
+  "description": "Conducts a structured voice-based medical assessment interview. Collects lifestyle factors, symptom history, family medical history, and current medications. Generates a structured transcript upon completion.",
+  "agent_type": "voice",
+  "accessor": "websocket",
+  "auto_generated": true
+}

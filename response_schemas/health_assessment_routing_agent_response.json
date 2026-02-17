@@ -1,0 +1,28 @@
+{
+  "agent_name": "Health Assessment & Routing Agent",
+  "agent_id": "6994948c002a67197d38f0b1",
+  "description": "Analyzes user-submitted health details (age, pre-existing conditions, lifestyle factors) and determines whether a physical medical checkup or telemedical checkup is required. Returns routing decision with reasoning.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "routing_decision": "string",
+    "reasoning": "string",
+    "risk_factors": [
+      "string"
+    ],
+    "health_summary": "string",
+    "bmi": "number",
+    "risk_level": "string"
+  },
+  "example_response": {
+    "routing_decision": "Either 'physical' or 'telemedical'",
+    "reasoning": "Detailed explanation of the routing decision",
+    "risk_factors": [
+      "sample string"
+    ],
+    "health_summary": "Brief summary of the applicant's health profile",
+    "bmi": 0,
+    "risk_level": "Overall risk level: low, moderate, high"
+  }
+}

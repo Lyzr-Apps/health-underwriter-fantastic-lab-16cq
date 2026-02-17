@@ -1,0 +1,76 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "User Health Details",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "health_assessment_agent",
+        "type": "Agent",
+        "label": "Health Assessment & Routing Agent",
+        "nodeCategory": "agent",
+        "agent_id": "6994948c002a67197d38f0b1"
+      },
+      {
+        "id": "telemedical_voice_agent",
+        "type": "Agent",
+        "label": "Telemedical Voice Agent",
+        "nodeCategory": "agent",
+        "agent_id": "699494a5c2206719ff3ab4f9"
+      },
+      {
+        "id": "policy_recommendation_agent",
+        "type": "Agent",
+        "label": "Policy Recommendation Agent",
+        "nodeCategory": "agent",
+        "agent_id": "699494c6e36d5b656d5d780a"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "health_assessment_agent"
+      },
+      {
+        "source": "health_assessment_agent",
+        "target": "telemedical_voice_agent"
+      },
+      {
+        "source": "telemedical_voice_agent",
+        "target": "policy_recommendation_agent"
+      }
+    ]
+  },
+  "agents": {
+    "health_assessment_routing": {
+      "agent_id": "6994948c002a67197d38f0b1",
+      "name": "Health Assessment & Routing Agent",
+      "type": "text",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    "telemedical_voice": {
+      "agent_id": "699494a5c2206719ff3ab4f9",
+      "name": "Telemedical Voice Agent",
+      "type": "voice",
+      "provider": "google",
+      "model": "gemini-2.5-pro",
+      "voice_config": {
+        "initiator": "human",
+        "message": "",
+        "language": "English",
+        "voice": "sage"
+      }
+    },
+    "policy_recommendation": {
+      "agent_id": "699494c6e36d5b656d5d780a",
+      "name": "Policy Recommendation Agent",
+      "type": "text",
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-5"
+    }
+  }
+}

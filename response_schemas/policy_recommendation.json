@@ -1,0 +1,51 @@
+{
+  "agent_name": "Policy Recommendation Agent",
+  "agent_id": "699494c6e36d5b656d5d780a",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "coverage_tier": {
+      "type": "string",
+      "description": "Standard, Enhanced, or Premium"
+    },
+    "recommended_policy_amount": {
+      "type": "string",
+      "description": "Recommended policy amount in USD"
+    },
+    "estimated_annual_premium": {
+      "type": "string",
+      "description": "Estimated annual premium in USD"
+    },
+    "policy_term": {
+      "type": "string",
+      "description": "Recommended policy term"
+    },
+    "risk_score": {
+      "type": "number",
+      "description": "Overall risk score from 1-100"
+    },
+    "risk_level": {
+      "type": "string",
+      "description": "low, moderate, or high"
+    },
+    "exclusions": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "List of exclusions or special conditions"
+    },
+    "reasoning": {
+      "type": "string",
+      "description": "Detailed explanation of the recommendation"
+    },
+    "wellness_suggestions": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Suggestions that could improve their rate"
+    },
+    "health_data_summary": {
+      "type": "string",
+      "description": "Summary of all health data considered"
+    }
+  }
+}

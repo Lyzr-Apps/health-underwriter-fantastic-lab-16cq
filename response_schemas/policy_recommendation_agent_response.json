@@ -1,0 +1,40 @@
+{
+  "agent_name": "Policy Recommendation Agent",
+  "agent_id": "699494c6e36d5b656d5d780a",
+  "description": "Reviews all collected health data (intake form + uploaded medical report OR voice assessment transcript) and determines the recommended insurance policy amount, coverage tier, premium estimate, and any exclusions or conditions.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "coverage_tier": "string",
+    "recommended_policy_amount": "string",
+    "estimated_annual_premium": "string",
+    "policy_term": "string",
+    "risk_score": "number",
+    "risk_level": "string",
+    "exclusions": [
+      "string"
+    ],
+    "reasoning": "string",
+    "wellness_suggestions": [
+      "string"
+    ],
+    "health_data_summary": "string"
+  },
+  "example_response": {
+    "coverage_tier": "Standard, Enhanced, or Premium",
+    "recommended_policy_amount": "Recommended policy amount in USD",
+    "estimated_annual_premium": "Estimated annual premium in USD",
+    "policy_term": "Recommended policy term",
+    "risk_score": 0,
+    "risk_level": "low, moderate, or high",
+    "exclusions": [
+      "sample string"
+    ],
+    "reasoning": "Detailed explanation of the recommendation",
+    "wellness_suggestions": [
+      "sample string"
+    ],
+    "health_data_summary": "Summary of all health data considered"
+  }
+}

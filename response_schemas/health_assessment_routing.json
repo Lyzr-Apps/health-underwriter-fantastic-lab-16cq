@@ -1,0 +1,34 @@
+{
+  "agent_name": "Health Assessment & Routing Agent",
+  "agent_id": "6994948c002a67197d38f0b1",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "routing_decision": {
+      "type": "string",
+      "description": "Either 'physical' or 'telemedical'"
+    },
+    "reasoning": {
+      "type": "string",
+      "description": "Detailed explanation of the routing decision"
+    },
+    "risk_factors": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "List of identified risk factors"
+    },
+    "health_summary": {
+      "type": "string",
+      "description": "Brief summary of the applicant's health profile"
+    },
+    "bmi": {
+      "type": "number",
+      "description": "Calculated BMI value"
+    },
+    "risk_level": {
+      "type": "string",
+      "description": "Overall risk level: low, moderate, high"
+    }
+  }
+}

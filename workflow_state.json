@@ -1,0 +1,19 @@
+{
+  "agents": {
+    "health_assessment_routing": {
+      "agent_id": "6994948c002a67197d38f0b1",
+      "name": "Health Assessment & Routing Agent",
+      "type": "text"
+    },
+    "telemedical_voice": {
+      "agent_id": "699494a5c2206719ff3ab4f9",
+      "name": "Telemedical Voice Agent",
+      "type": "voice"
+    },
+    "policy_recommendation": {
+      "agent_id": "699494c6e36d5b656d5d780a",
+      "name": "Policy Recommendation Agent",
+      "type": "text"
+    }
+  }
+}
